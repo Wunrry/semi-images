@@ -1,0 +1,3 @@
+applied train-only sparse mask: data=/data/workspace/semi/clusp/data/tep_t40_sparse_x38 rate=0.05 seed=42 kept_train=9200/184400
+Unified V4 summary saved: /data/workspace/semi/.tmp/confirm_runs/tep_x38_conv_606060_s0_detached_20260509_124040/runs/group_a/xmeas_38/lr5/seed_0/backbone/artifacts/xmeas_38/seed_0/tep_backbone/summary.json
+TEP unified V4 matrix done. Table: /data/workspace/semi/.tmp/confirm_runs/tep_x38_conv_606060_s0_detached_20260509_124040/runs/group_a/xmeas_38/lr5/seed_0/backbone/tep_backbone_metrics.csv
